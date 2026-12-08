@@ -1,0 +1,13 @@
+{
+  "sovellus": "LogPT – logistiikan perustutkinto",
+  "paketoitu": "2026-12-07",
+  "lahde": "https://github.com/rokka7854-commits/logPT",
+  "commit": "2eba27f7dfae9e9e25938f52f931903dc2700b9a",
+  "commit_aika": "2026-12-03T15:21:03+02:00",
+  "julkaisutapa": "GitHub Pages",
+  "pages_kansio": "/ (root)",
+  "muutokset": [
+    "Julkaisuhakemistoon sisältyy .nojekyll.",
+    "Lisätty tämä ASENNUS.txt ja LAHDEVERSIO.json; sovelluksen toiminnallisuutta ei muutettu."
+  ]
+}
