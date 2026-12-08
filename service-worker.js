@@ -1,4 +1,4 @@
-const CACHE_NAME = 'logpt-v9';
+const CACHE_NAME = 'logpt-v11-lentorahti';
 const APP_FILES = [
   './',
   './index.html',
@@ -27,3 +27,4 @@ self.addEventListener('fetch', event => {
     return response;
   }).catch(() => caches.match('./index.html'))));
 });
+
